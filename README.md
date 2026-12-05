@@ -38,5 +38,5 @@ My long-term goal is to work at the intersection of Electronics, Robotics, and A
 </p>
 
 <p align="center">
-  <code>prathameshprabhakar27@gmail.com</code> &nbsp;|&nbsp; <code>contact@brunogg.in</code>
+  <code>prathameshprabhakar27@gmail.com</code> &nbsp;|&nbsp; <code>contact@prathameshp.in</code>
 </p>
